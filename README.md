@@ -1,2 +1,2 @@
 # jeevan
-python program
+print("python program");
